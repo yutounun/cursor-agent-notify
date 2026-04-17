@@ -1,0 +1,25 @@
+{
+  "name": "cursor-agent-notify",
+  "version": "1.0.0",
+  "description": "macOS notifications when Cursor or Claude Code agents finish (Stop hook installer)",
+  "bin": {
+    "cursor-agent-notify": "./bin/install.js"
+  },
+  "files": [
+    "bin",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "cursor",
+    "claude-code",
+    "notification",
+    "macos",
+    "hooks"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
